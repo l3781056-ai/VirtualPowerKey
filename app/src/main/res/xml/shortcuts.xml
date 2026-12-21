@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="power_menu"
+        android:enabled="true"
+        android:shortcutShortLabel="電源選單"
+        android:shortcutLongLabel="叫出關機與重開機選單">
+        <intent
+            android:action="com.haochuan.virtualpowerkey.ACTION_POWER_MENU"
+            android:targetPackage="com.haochuan.virtualpowerkey"
+            android:targetClass="com.haochuan.virtualpowerkey.MainActivity" />
+    </shortcut>
+</shortcuts>

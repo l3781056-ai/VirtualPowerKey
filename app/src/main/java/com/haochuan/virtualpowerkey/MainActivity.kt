@@ -15,6 +15,23 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        val action = intent?.action
+        if (action == "com.haochuan.virtualpowerkey.ACTION_POWER_MENU") {
+            if (PowerAccessibilityService.showPowerDialog()) {
+                finishAndRemoveTask()
+                return
+            }
+        } else if (PowerAccessibilityService.instance != null) {
+            if (PowerAccessibilityService.lockScreen()) {
+                finishAndRemoveTask()
+                return
+            }
+        }
+
+        showSetupUi()
+    }
+
+    private fun showSetupUi() {
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
@@ -31,7 +48,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         val desc = TextView(this).apply {
-            text = "開啟無障礙服務後，螢幕會出現可拖曳的懸浮球：\n\n• 短按：鎖定螢幕\n• 長按：叫出電源選單"
+            text = "無懸浮球清爽版：\n\n• 點桌面圖示：直接鎖定螢幕\n• 長按桌面圖示 → 點「電源選單」：關機／重開機\n\n請先開啟無障礙服務："
             textSize = 18f
             setTextColor(Color.WHITE)
             gravity = Gravity.CENTER
