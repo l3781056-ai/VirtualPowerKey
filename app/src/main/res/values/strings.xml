@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_power_short">電源選單</string>
+    <string name="shortcut_power_long">叫出關機與重開機選單</string>
+</resources>

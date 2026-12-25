@@ -3,8 +3,8 @@
     <shortcut
         android:shortcutId="power_menu"
         android:enabled="true"
-        android:shortcutShortLabel="電源選單"
-        android:shortcutLongLabel="叫出關機與重開機選單">
+        android:shortcutShortLabel="@string/shortcut_power_short"
+        android:shortcutLongLabel="@string/shortcut_power_long">
         <intent
             android:action="com.haochuan.virtualpowerkey.ACTION_POWER_MENU"
             android:targetPackage="com.haochuan.virtualpowerkey"
