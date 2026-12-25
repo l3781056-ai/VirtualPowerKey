@@ -2,4 +2,5 @@
 <resources>
     <string name="shortcut_power_short">電源選單</string>
     <string name="shortcut_power_long">叫出關機與重開機選單</string>
+    <string name="accessibility_service_description">提供桌面圖示點擊鎖定螢幕與長按電源選單功能</string>
 </resources>
